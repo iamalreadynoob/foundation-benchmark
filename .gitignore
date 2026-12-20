@@ -1,0 +1,10 @@
+# Personal Claude Code overrides
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/

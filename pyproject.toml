@@ -1,0 +1,22 @@
+[project]
+name = "foundation-benchmark"
+version = "0.1.0"
+description = "Asks every model on an OpenAI-compatible API the same questions about Asimov's Foundation"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pre-commit>=4.7.0",
+    "scikit-learn>=1.9.1",
+]
